@@ -2,8 +2,8 @@
   "schema": 1,
   "courseId": 2084,
   "repository": "LearningOS/2026a-rustling-kikicrisk-gif",
-  "commit": "e085106e7b70d9bd0cfa49924372e2666b266fae",
-  "score": 33,
+  "commit": "75a947e3f1e649f54348b7474f05f880bd1b566e",
+  "score": 34,
   "totalScore": 110,
   "exercises": [
     {
@@ -240,9 +240,9 @@
     {
       "name": "enums1",
       "max": 1,
-      "score": 0,
-      "status": "fail",
-      "exitCode": 1
+      "score": 1,
+      "status": "pass",
+      "exitCode": 0
     },
     {
       "name": "enums2",
@@ -778,9 +778,9 @@
     }
   ],
   "student": "kikicrisk-gif",
-  "runId": "47653712391",
+  "runId": "47657675365",
   "runAttempt": "1",
   "upload": {
-    "status": "accepted"
+    "status": "pending"
   }
 }
